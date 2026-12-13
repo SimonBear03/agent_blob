@@ -14,7 +14,7 @@ Always-on gateway + runtime (“master AI”) with:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.lock
 
 cp .env.example .env
  # Set OPENAI_API_KEY in .env
